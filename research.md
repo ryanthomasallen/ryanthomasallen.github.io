@@ -3,7 +3,7 @@ layout: default
 title: "Research"
 permalink: /research/
 description: "Publications and working papers by Ryan T. Allen on AI strategy, data-driven innovation, and machine learning in management."
-last_modified_at: 2026-10-20
+last_modified_at: 2026-12-08
 ---
 # Research
 
@@ -11,7 +11,7 @@ last_modified_at: 2026-10-20
 
 <hr style="border:1px solid gray">
 <p style="text-indent: -2em; padding-left: 2em;">
-<strong>"Controlled Experiments in Uncontrolled Environments: The Limits of A/B Testing in Startups"</strong> with Travis Howell, Anavir Shermon, and Todd Hall. Conditionally accepted at <i>Organization Science</i>.
+<a href="https://pubsonline.informs.org/doi/abs/10.1287/orsc.2025.21384" target="_blank" rel="noopener noreferrer">"Controlled Experiments in Uncontrolled Environments: The Limits of A/B Testing in Startups"</a> with Travis Howell, Anavir Shermon, and Todd Hall. <i>Organization Science</i>.
 </p>
 <ul>
 <details><summary>Click to display Abstract</summary>Startups increasingly rely on controlled experiments such as A/B testing to navigate uncertainty as they grow. We theorize and show that the methodological rigor these experiments demand often clashes with the volatile realities of entrepreneurship. Relying on the idea of “entrepreneurs as scientists,” we contend that, as in academic research, valid inference requires certain methodological conditions: a stable data-generating process, ceteris paribus, and a sufficient sample size. Yet these conditions are often violated in startups’ uncertain and dynamic environment, and we theorize that experimental feedback becomes distorted in practice when these conditions are violated. Using panel data on 1,558 U.S. e-commerce startups from 2017–2023, we confirm that while A/B testing is associated with higher performance on average, this positive association significantly weakens, and sometimes even reverses, when these conditions are not met.</details>
