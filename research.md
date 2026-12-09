@@ -114,7 +114,7 @@ Code repository <a href = "https://github.com/ryantallen/bbb_benchmark_public">H
 
 <hr style="border:none;height:1px;">  
 <p style = "text-indent: -2em; padding-left: 2em;">
-<strong>"Founding Team Composition and Startup Organizational Design"</strong> with Todd Hall, Travis Howell, and Anavir Shermon. Under Review at <i>Organization Science</i>.
+<strong>"Founding Team Composition and Startup Organizational Design"</strong> with Todd Hall, Travis Howell, and Anavir Shermon. Revise and Resubmit at <i>Organization Science</i>.
 </p>
 
 <hr style="border:none;height:1px;">  
