@@ -127,7 +127,7 @@ Code repository <a href = "https://github.com/ryantallen/bbb_benchmark_public">H
 
 <hr style="border:none;height:1px;">  
 <p style = "text-indent: -2em; padding-left: 2em;">
-<strong>"Artificial Intelligence and the Limits of the Solo Firm"</strong> with Travis Howell, Anavir Shermon, and Todd Hall. Under Review at <i>Academy of Management Review</i>.
+<strong>"Artificial Intelligence and the Limits of the Solo Firm"</strong> with Travis Howell, Anavir Shermon, and Todd Hall. Reject and Resubmit at <i>Organization Science</i>.
 </p>
 
 ## Working Papers
